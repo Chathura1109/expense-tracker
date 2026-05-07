@@ -1,0 +1,88 @@
+
+h1 {
+    font-family: Arial, sans-serif;
+    text-decoration: underline;
+    text-align: center;
+    color: yellow;
+}
+
+#container {
+    max-width: 500px;
+    padding: 10px;
+    margin: 40px auto;
+    border-radius: 10px;
+    text-align: center;
+    background-color: rgba(26, 24, 24, 0.808);
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+form label{
+    color: aliceblue;
+}
+
+#submit-form {
+    width: 80%;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background-color: blue;
+    padding: 10px;
+    margin: 10px;
+}
+
+label{
+    padding: 10px;
+}
+
+input, #ex-category {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid brown;
+    margin-top: 8px;
+}
+
+form div {
+    width: 80%;
+    margin-bottom: 12px;
+}
+
+#total{
+    color: yellow;
+    font-size: 25px;
+}
+
+button{
+    color: white;
+    background-color: red;
+    margin-left: 10px;
+    padding: 5px;
+    border-radius: 8px;
+
+}
+
+#display-ex {
+    font-size: 18px;
+    color: aqua;
+}
+
+.expense-item {
+    background: rgba(0,0,0,0.2);
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
